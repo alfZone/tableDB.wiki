@@ -45,9 +45,9 @@ The table title is changed using the `$table->setTitle("Users List");` method;
 The choice of the table to be generated is done in the property `$table->prepareTable("users");`
 
 We can decide which table fields we are going to see according to the operation we are performing. In the property $`table->setFieldsActive("id, name, login, email, asset", 'list');` we indicate in a string the table fields separated by commas in the first parameter and the action in the second. Possible actions are:
-* list - the list of columns in the table;
+* list or see - the list of columns in the table;
 * new - the list of fields to be shown when we are adding a new record;
-* edit - the list of fields to be shown when editing a record;
+* edt - the list of fields to be shown when editing a record;
 * csv - the list of fields to be added in an import
 
 
