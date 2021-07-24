@@ -1,4 +1,4 @@
-``Welcome to the TableBD wiki!
+# Welcome to the TableBD wiki!
 
 The idea for this object is to provide a simple way to manage a databes table. With some configurations we can list a tables, add a new record, change and update a record, delete a record and insert several records using a csv file.
 
@@ -52,3 +52,9 @@ We can decide which table fields we are going to see according to the operation 
 
 
 we use `$table->setFieldPass("password",0, "md5");` to indicate if a field is of type password and which encryption key should be used
+
+
+When the table we are using has foreign keys or has encoded values, it is possible to transform these fields to receive values ​​from sql queries to other tables or receive a list of values
+In the case of a query to another database table, we use the property $table->setFieldList("type",1,"SELECT `id`, `userType` FROM `userTypes` order by `userType` "); which has as its first parameter the estragueiro key field. The second parameter is the list type: 1 - sql query; 2 - list of fields. The third parameter is a sql statement where we pass the ID and then the text field.
+In the case of a list, we change the second and third parameters ($table->setFieldList("active",2,"0=>inactive,1=>active");)
+putting 2 in the second (2 - list of fields) and the third is a string with the list of options, separated by comma, with the for key=> value.
