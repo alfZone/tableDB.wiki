@@ -17,7 +17,7 @@ The Database and simple_html_dom classes must be included in the TableBD class
 a php file must be created, as in the example exempleUserManager.php also included in the package
 
      $table= new TableBD();
-     $table->setTemplate("../templates/matrixAdmin/tables.html");
+     $table->setTemplate("templatePath/tables.html");
      $table->setTitulo("Lista de Utilizadores");
      $table->preparaTabela("users");
      $table->setAtivaCampos("id, nome, login, email, ativo", 'ver');
@@ -38,5 +38,5 @@ a php file must be created, as in the example exempleUserManager.php also includ
 
 To create the class we use `$table= new TableBD();`
 
-We can customize a [[TemplatePage|TemplatePage]]. To define this page template with the table we indicate the path in `$table->setTemplate("../templates/matrixAdmin/tables.html");`
+We can customize a [[Template Page|TemplatePage]]. To define this page template with the table we indicate the path in `$table->setTemplate("templatePath/tables.html");`
 
