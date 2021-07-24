@@ -25,8 +25,8 @@ a php file must be created, as in the example exempleUserManager.php also includ
      $table->setFieldsAtive("nome, login, pass, email, tipo, ativo", 'novo');
      $table->setFieldsAtive("nome, login, pass, email, tipo, ativo", 'csv');
      $table->setFieldsAtive("nome, login, pass, email, tipo, ativo", 'editar');
-     $table->setCampoLista("tipo",1,"SELECT `id`, `userType` FROM `userTypes`  order by `userType` ");
-     $table->setCampoLista("ativo",2,"0=>inativo,1=>ativo");
+     $table->setFieldList("tipo",1,"SELECT `id`, `userType` FROM `userTypes`  order by `userType` ");
+     $table->setFieldList("ativo",2,"0=>inativo,1=>ativo");
      $table->setPaginaVer("viewRecordPage.php");
      //$tabela->setLabel('title',"Título");
      //$tabela->preparaSQLparaAccao('novo');
