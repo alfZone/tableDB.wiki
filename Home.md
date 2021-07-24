@@ -12,19 +12,19 @@ To use it, two more classes and an HTML file are needed. Classes are provided in
 Download files to a server folder.
 The Database and simple_html_dom classes must be included in the TableBD class
 
-# Usage
+# Basic usage
 
 a php file must be created, as in the example exempleUserManager.php also included in the package
 
      $table= new TableBD();
      $table->setTemplate("templatePath/tables.html");
-     $table->setTitulo("Lista de Utilizadores");
-     $table->preparaTabela("users");
-     $table->setAtivaCampos("id, nome, login, email, ativo", 'ver');
+     $table->setTitle("Users List");
+     $table->prepareTable("users");
+     $table->setFieldsAtive("id, nome, login, email, ativo", 'ver');
      $table->setCampoPass("senha",0, "md5");
-     $table->setAtivaCampos("nome, login, pass, email, tipo, ativo", 'novo');
-     $table->setAtivaCampos("nome, login, pass, email, tipo, ativo", 'csv');
-     $table->setAtivaCampos("nome, login, pass, email, tipo, ativo", 'editar');
+     $table->setFieldsAtive("nome, login, pass, email, tipo, ativo", 'novo');
+     $table->setFieldsAtive("nome, login, pass, email, tipo, ativo", 'csv');
+     $table->setFieldsAtive("nome, login, pass, email, tipo, ativo", 'editar');
      $table->setCampoLista("tipo",1,"SELECT `id`, `userType` FROM `userTypes`  order by `userType` ");
      $table->setCampoLista("ativo",2,"0=>inativo,1=>ativo");
      $table->setPaginaVer("viewRecordPage.php");
@@ -40,3 +40,6 @@ To create the class we use `$table= new TableBD();`
 
 We can customize a [[Template Page|TemplatePage]]. To define this page template with the table we indicate the path in `$table->setTemplate("templatePath/tables.html");`
 
+The table title is changed using the `$table->setTitle("Users List");` method;
+
+The choice of the table to be generated is done in the property `$table->prepareTable("users");`
