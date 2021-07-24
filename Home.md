@@ -38,5 +38,5 @@ a php file must be created, as in the example exempleUserManager.php also includ
 
 To create the class we use `$table= new TableBD();`
 
-We can customize a [Template Page]. To define this page template with the table we indicate the path in `$table->setTemplate("../templates/matrixAdmin/tables.html");`
+We can customize a [TemplatePage]. To define this page template with the table we indicate the path in `$table->setTemplate("../templates/matrixAdmin/tables.html");`
 
