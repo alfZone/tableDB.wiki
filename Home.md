@@ -76,4 +76,4 @@ In the case of a list, we change the second and third parameters (`$table->setFi
 putting 2 in the second (2 - list of fields) and the third is a string with the list of options, separated by comma, with the for key=> value.
 
 
-In the property `$table->get Link Page("viewRecordPage.php");` we can indicate which page should be opened to show a record. A new icon will appear for this.
+In the property `$table->getLinkPage("viewRecordPage.php");` we can indicate which page should be opened to show a record. A new icon will appear for this.
