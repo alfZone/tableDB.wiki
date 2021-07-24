@@ -21,7 +21,7 @@ a php file must be created, as in the example exempleUserManager.php also includ
      $table->setTitle("Users List");
      $table->prepareTable("users");
      $table->setFieldsAtive("id, nome, login, email, ativo", 'ver');
-     $table->setCampoPass("senha",0, "md5");
+     $table->setFieldPass("senha",0, "md5");
      $table->setFieldsAtive("nome, login, pass, email, tipo, ativo", 'novo');
      $table->setFieldsAtive("nome, login, pass, email, tipo, ativo", 'csv');
      $table->setFieldsAtive("nome, login, pass, email, tipo, ativo", 'editar');
@@ -49,3 +49,6 @@ We can decide which table fields we are going to see according to the operation 
 * new - the list of fields to be shown when we are adding a new record;
 * edit - the list of fields to be shown when editing a record;
 * csv - the list of fields to be added in an import
+
+
+we use `$table->setFieldPass("password",0, "md5");` to indicate if a field is of type password and which encryption key should be used
