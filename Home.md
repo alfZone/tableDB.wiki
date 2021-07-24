@@ -43,3 +43,9 @@ We can customize a [[Template Page|TemplatePage]]. To define this page template 
 The table title is changed using the `$table->setTitle("Users List");` method;
 
 The choice of the table to be generated is done in the property `$table->prepareTable("users");`
+
+We can decide which table fields we are going to see according to the operation we are performing. In the property $`table->setFieldsActive("id, name, login, email, asset", 'list');` we indicate in a string the table fields separated by commas in the first parameter and the action in the second. Possible actions are:
+* list - a lista das colunas da tabela;
+* new - a lista de campos a serem mostrados quando estamos a adicionar um novo registo;
+* edit - a lista de campos a serem mostrados quando estamos a editar um registo;
+* csv - a lista de campos a serem adicionado numa importação
