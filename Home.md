@@ -22,8 +22,8 @@ $table->setTemplate("../templates/matrixAdmin/tables.html");`
 
 
 
-`$table= new TableBD();    
-$table->setTemplate("../templates/matrixAdmin/tables.html");    
+`$table= new TableBD();`    
+`$table->setTemplate("../templates/matrixAdmin/tables.html");`    
 $table->setTitulo("Lista de Utilizadores");   
 $table->preparaTabela("users");
 $table->setAtivaCampos("id, nome, login, email, ativo", 'ver');
