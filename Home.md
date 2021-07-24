@@ -27,7 +27,7 @@ a php file must be created, as in the example exempleUserManager.php also includ
      $table->setFieldsAtive("nome, login, pass, email, tipo, ativo", 'editar');
      $table->setFieldList("tipo",1,"SELECT `id`, `userType` FROM `userTypes`  order by `userType` ");
      $table->setFieldList("ativo",2,"0=>inativo,1=>ativo");
-     $table->setPaginaVer("viewRecordPage.php");
+     $table->setLinkPage("viewRecordPage.php");
      //$tabela->setLabel('title',"Título");
      //$tabela->preparaSQLparaAccao('novo');
      //$tabela->fazlista();
@@ -62,3 +62,6 @@ In the case of a query to another database table, we use the property `$table->s
 The third parameter is a sql statement where we pass the ID and then the text field.
 In the case of a list, we change the second and third parameters (`$table->setFieldList("active",2,"0=>inactive,1=>active");`)
 putting 2 in the second (2 - list of fields) and the third is a string with the list of options, separated by comma, with the for key=> value.
+
+
+In the property `$table->get Link Page("viewRecordPage.php");` we can indicate which page should be opened to show a record. A new icon will appear for this.
