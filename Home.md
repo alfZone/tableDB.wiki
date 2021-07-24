@@ -55,6 +55,9 @@ we use `$table->setFieldPass("password",0, "md5");` to indicate if a field is of
 
 
 When the table we are using has foreign keys or has encoded values, it is possible to transform these fields to receive values ​​from sql queries to other tables or receive a list of values
-In the case of a query to another database table, we use the property `$table->setFieldList("type",1,"SELECT `id`, `userType` FROM `userTypes` order by `userType` ");` which has as its first parameter the estragueiro key field. The second parameter is the list type: 1 - sql query; 2 - list of fields. The third parameter is a sql statement where we pass the ID and then the text field.
+In the case of a query to another database table, we use the property `$table->setFieldList("type",1,"SELECT `id`, `userType` FROM `userTypes` order by `userType` ");` which has as its first parameter the estragueiro key field. The second parameter is the list type: 
+* 1 - sql query; 
+* 2 - list of fields. 
+The third parameter is a sql statement where we pass the ID and then the text field.
 In the case of a list, we change the second and third parameters (`$table->setFieldList("active",2,"0=>inactive,1=>active");`)
 putting 2 in the second (2 - list of fields) and the third is a string with the list of options, separated by comma, with the for key=> value.
