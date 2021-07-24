@@ -11,6 +11,14 @@ To use it, two more classes and an HTML file are needed. Classes are provided in
 
 [[https://github.com/alfZone/tabledb/blob/main/images/main.JPG|alt=main]]
 
+[[https://github.com/alfZone/tabledb/blob/main/images/new.JPG|alt=new]]
+
+[[https://github.com/alfZone/tabledb/blob/main/images/import.JPG|alt=import]]
+
+[[https://github.com/alfZone/tabledb/blob/main/images/del.JPG|alt=delete]]
+
+[[https://github.com/alfZone/tabledb/blob/main/images/edit.JPG|alt=edit]]
+
 # Install
 
 Download files to a server folder.
