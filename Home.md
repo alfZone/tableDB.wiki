@@ -19,7 +19,6 @@ a php file must be created, as in the example exempleUserManager.php also includ
 ``$table= new TableBD();`
 
 `$table->setTemplate("../templates/matrixAdmin/tables.html");`
-
 `$table->setTitulo("Lista de Utilizadores");`
 `$table->preparaTabela("users");`
 `$table->setAtivaCampos("id, nome, login, email, ativo", 'ver');`
