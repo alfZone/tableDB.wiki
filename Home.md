@@ -21,16 +21,16 @@ a php file must be created, as in the example exempleUserManager.php also includ
 `$table->setTitulo("Lista de Utilizadores");`   
 `$table->preparaTabela("users");`
 `$table->setAtivaCampos("id, nome, login, email, ativo", 'ver');`
-$table->setCampoPass("senha",0, "md5");
-$table->setAtivaCampos("nome, login, pass, email, tipo, ativo", 'novo');
-$table->setAtivaCampos("nome, login, pass, email, tipo, ativo", 'csv');
-$table->setAtivaCampos("nome, login, pass, email, tipo, ativo", 'editar');
-$table->setCampoLista("tipo",1,"SELECT `id`, `userType` FROM `userTypes`  order by `userType` ");
-$table->setCampoLista("ativo",2,"0=>inativo,1=>ativo");
-$table->setPaginaVer("viewRecordPage.php");
-//$tabela->setLabel('title',"Título");
-//$tabela->preparaSQLparaAccao('novo');
-//$tabela->fazlista();
-//$tabela->includes(); 
-//$tabela->formulario();
-$table->showHTML();`
+`$table->setCampoPass("senha",0, "md5");`
+`$table->setAtivaCampos("nome, login, pass, email, tipo, ativo", 'novo');`
+`$table->setAtivaCampos("nome, login, pass, email, tipo, ativo", 'csv');`
+`$table->setAtivaCampos("nome, login, pass, email, tipo, ativo", 'editar');`
+`$table->setCampoLista("tipo",1,"SELECT `id`, `userType` FROM `userTypes`  order by `userType` ");`
+`$table->setCampoLista("ativo",2,"0=>inativo,1=>ativo");`
+`$table->setPaginaVer("viewRecordPage.php");`
+`//$tabela->setLabel('title',"Título");`
+`//$tabela->preparaSQLparaAccao('novo');`
+`//$tabela->fazlista();`
+`//$tabela->includes(); `
+`//$tabela->formulario();`
+`$table->showHTML();``
