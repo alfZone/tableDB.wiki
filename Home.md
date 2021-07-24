@@ -7,6 +7,10 @@ It is intended to manage a database table providing some properties.
 
 To use it, two more classes and an HTML file are needed. Classes are provided in the package and an example HTML file is also provided.
 
+# Images
+
+
+
 # Install
 
 Download files to a server folder.
