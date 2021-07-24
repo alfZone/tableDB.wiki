@@ -1,4 +1,4 @@
-Welcome to the TableBD wiki!
+``Welcome to the TableBD wiki!
 
 The idea for this object is to provide a simple way to manage a databes table. With some configurations we can list a tables, add a new record, change and update a record, delete a record and insert several records using a csv file.
 
@@ -38,5 +38,5 @@ a php file must be created, as in the example exempleUserManager.php also includ
 
 To create the class we use `$table= new TableBD();`
 
-We can customize a [[TemplatePage][TemplatePage]]. To define this page template with the table we indicate the path in `$table->setTemplate("../templates/matrixAdmin/tables.html");`
+We can customize a [[TemplatePage|TemplatePage]]. To define this page template with the table we indicate the path in `$table->setTemplate("../templates/matrixAdmin/tables.html");`
 
