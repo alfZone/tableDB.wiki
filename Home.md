@@ -28,15 +28,16 @@ The Database and simple_html_dom classes must be included in the TableBD class
 
 a php file must be created, as in the example exempleUserManager.php also included in the package
 
-     $table= new TableBD();
-     $table->setTemplate("templatePath/tables.html");
-     $table->setTitle("Users List");
-     $table->prepareTable("users");
-     $table->setFieldsAtive("id, nome, login, email, ativo", 'ver');
-     $table->setFieldPass("senha",0, "md5");
-     $table->setFieldsAtive("nome, login, pass, email, tipo, ativo", 'novo');
-     $table->setFieldsAtive("nome, login, pass, email, tipo, ativo", 'csv');
-     $table->setFieldsAtive("nome, login, pass, email, tipo, ativo", 'editar');
+     $table= new TableBD();                                            //set the fields you want fill when creating a new record
+     $table->setTemplate("templatePath/tables.html");                  //define the temple path
+     $table->setTitle("Users List");                                   //set a page title
+     $table->prepareTable("users");                                    //prepare a database table named users 
+     $table->setFieldsAtive("id, nome, login, email, ativo", 'ver');   //set the fields you want to see in the list    
+     $table->setFieldPass("senha",0, "md5");                           //define field name senha (in portuguese password) as a password, hidding the file 
+                                                                       //when typing and encriped when saveded in database
+     $table->setFieldsAtive("nome, login, pass, email, tipo, ativo", 'novo');    //set the fields you want fill when creating a new record
+     $table->setFieldsAtive("nome, login, pass, email, tipo, ativo", 'csv');     //set the fields you want fill when importing a set of records
+     $table->setFieldsAtive("nome, login, pass, email, tipo, ativo", 'editar');  //set the fields you want fill when editing a record
      $table->setFieldList("tipo",1,"SELECT `id`, `userType` FROM `userTypes`  order by `userType` ");
      $table->setFieldList("ativo",2,"0=>inativo,1=>ativo");
      $table->setLinkPage("viewRecordPage.php");
