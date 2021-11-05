@@ -1,6 +1,6 @@
 ## Specific methods
 
-**setCalculatedField($nameField,$sqlCalcFormula) ** - Add a new calculated field, where $nameField is the name for the new field we want to add and that will result from a sql operation, and $sqlCalcFormula is a sql operation that can involve other fields in the table
+****setCalculatedField($nameField,$sqlCalcFormula) ** **- Add a new calculated field, where $nameField is the name for the new field we want to add and that will result from a sql operation, and $sqlCalcFormula is a sql operation that can involve other fields in the table
 
 Can be used to add fields to the table that can be displayed. For example the VAT value of a product or a substring of a text
 
