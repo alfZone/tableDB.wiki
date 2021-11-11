@@ -21,3 +21,14 @@ exemple:
 $table->setDefaultValue("created_by", "$userId");
 
 set the userId of a loged user to be the creator of a record
+
+
+### setJSAction($field, $action) 
+
+Set a javascript action to a field. $Field is the name of field to add a javascript action, and $action is the action you want to call
+
+exemple:
+
+$tabela->setJSAction('sectionid','onClick="FilterItems(this.value);"');
+
+In this example we are indicating that the HTML element it becomes click sensitive and in this event it will call the FilterItems function
