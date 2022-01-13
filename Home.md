@@ -24,6 +24,19 @@ To use it, two more classes and an HTML file are needed. Classes are provided in
 Download files to a server folder.
 The Database and simple_html_dom classes must be included in the TableBD class
 
+## include without class loaders
+
+If you don't uses a class loader you need to change the lines
+
+`use classes\db\Database;`
+`use classes\simplehtmldom\simple_html_dom;`
+
+to 
+
+`include_once("Database.php");
+include_once("simplehtmldom\simple_html_dom");`
+
+
 # Basic usage
 
 a php file must be created, as in the example exempleUserManager.php also included in the package
