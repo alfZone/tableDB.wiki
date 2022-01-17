@@ -26,7 +26,7 @@ The Database and simple_html_dom classes must be included in the TableBD class
 
 you need to decompress simple_html_dom.zip.
 
-## include without class loaders
+## If you don't use a class loaders
 
 If you don't uses a class autoload you need to change the lines in the class TableBD.php
 
