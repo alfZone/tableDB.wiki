@@ -1,11 +1,11 @@
 # Welcome to the TableBD wiki!
 
-The idea for this object is to provide a simple way to manage a databes table. With some configurations we can list a tables, add a new record, change and update a record, delete a record and insert several records using a csv file.
+The idea for this class is to provide a simple way to manage a database table. With some configurations we can list a tables, add a new record, change and update a record, delete a record and insert several records using a csv file.
 
 
 It is intended to manage a database table providing some properties.
 
-To use it, two more classes and an HTML file are needed. Classes are provided in the package and an example HTML file is also provided.
+To use it, two more classes and a template file in HTML (TableBD.html) are needed. Class and template are provided in the package and a HTML file that is an example (exempleUserManager.php) of use is also provided..
 
 # Images
 
