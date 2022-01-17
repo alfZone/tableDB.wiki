@@ -69,11 +69,11 @@ a php file must be created, as in the example exempleUserManager.php also includ
      $table->setFieldList("tipo",1,"SELECT `id`, `userType` FROM `userTypes`  order by `userType` ");
      $table->setFieldList("ativo",2,"0=>inativo,1=>ativo");
      $table->setLinkPage("viewRecordPage.php");
-     //$tabela->setLabel('title',"Título");
-     //$tabela->preparaSQLparaAccao('novo');
-     //$tabela->fazlista();
-     //$tabela->includes(); 
-     //$tabela->formulario();
+     //$table->setLabel('title',"Título");
+     //$table->preparaSQLparaAccao('novo');
+     //$table->fazlista();
+     //$table->includes(); 
+     //$table->formulario();
      $table->showHTML();
 
 
