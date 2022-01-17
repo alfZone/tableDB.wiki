@@ -2,7 +2,7 @@
  
 ### setCalculatedField($nameField,$sqlCalcFormula)
 
-Add a new calculated field, where $nameField is the name for the new field we want to add and that will result from a sql operation, and $sqlCalcFormula is a sql operation that can involve other fields in the table
+Adds a new calculated field, where $nameField is the name of the new field we want to add and which will result from a SQL operation, and $sqlCalcFormula is a SQL operation that can involve other fields in the table
 
 Can be used to add fields to the table that can be displayed. For example the VAT value of a product or a substring of a text
 
@@ -31,4 +31,4 @@ exemple:
 
 $tabela->setJSAction('sectionid','onClick="FilterItems(this.value);"');
 
-In this example we are indicating that the HTML element it becomes click sensitive and in this event it will call the FilterItems function
+In this example we are indicating that the HTML element it becomes click sensitive and in this event it will call the FilterItems function. Function FilterItems is not include and must be provide on table template file
