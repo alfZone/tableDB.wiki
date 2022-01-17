@@ -24,9 +24,11 @@ To use it, two more classes and an HTML file are needed. Classes are provided in
 Download files to a server folder.
 The Database and simple_html_dom classes must be included in the TableBD class
 
+you need to decompress simple_html_dom.zip.
+
 ## include without class loaders
 
-If you don't uses a class loader you need to change the lines
+If you don't uses a class autoload you need to change the lines in the class TableBD.php
 
 `use classes\db\Database;`
 `use classes\simplehtmldom\simple_html_dom;`
@@ -35,6 +37,19 @@ to
 
 `include_once("Database.php");
 include_once("simplehtmldom\simple_html_dom");`
+
+also you need to hide all `use ` and `namespace ` evocation in TableBD.php
+
+`//namespace classes\db;`
+`//use classes\db\Database;`
+`//use classes\simplehtmldom\simple_html_dom;`
+`//use DOMDocument;`
+`//use DomXPath;`
+
+and in the top of simple_html_dom.php
+
+`//namespace classes\simplehtmldom;`
+
 
 
 # Basic usage
