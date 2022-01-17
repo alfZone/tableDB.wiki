@@ -25,23 +25,28 @@ this form with the HTML id #frmIU is a form with one type of each HTML input ele
 
 Must include:
 > * `<input type="hidden" id="do" name="do" value="ci">` - to flag the action to perform
-> * #frmIOTitulo -  for the title of modal
+> * #frmIOTitulo -  for the title of modal form
 > * tbTitle -  the table title (optional)
 > * `<input type="text"` - for text fields
 > * `<input type="password"` - for password fields
 > * `<select` - for a list of values
 > * `<input type="date"` - for a date field
-> * `<textarea id="textAreaN">` - for a reach field text
+> * `<textarea id="textAreaN">` - for field text rich in text formats.
 > * `<input type="checkbox"` - for a checkbox
 
+## Modal form to delete
+
+An modal form to confirmation before delete a record should be added.
+
+Must include:
+> * an id #frmD
+> * `<input type="hidden" name="do" value="cd">` - to flag the action to perform
+> * `<input type="hidden" id="deleteKey" name="id" value="">` - to recibe the key field
+> * #delId element to presente the key of the record
+> * #delText element to show text (record description)
+> *.tbTitle - the table title (optional)
 
 
-#frmD - Form for confirm record delete. Must include:
-              <input type="hidden" name="do" value="cd">
-              <input type="hidden" id="deleteKey" name="id" value="">
-              #delId elemento to presente the key of the record
-              #delText element to show text (record description)
-              .tbTitle -  the table title (optional)
 #frmCSV - Form for importe csv file. Must include:
               <input type="hidden" name="do" value="csv">
               #importLst - for update de list of fields
