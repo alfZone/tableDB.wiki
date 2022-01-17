@@ -8,6 +8,7 @@ Can be used to add fields to the table that can be displayed. For example the VA
 
 
 `$table->setCalculatedField("urls1"," SUBSTRING(urls, 1, 3)");
+
 $table->setCalculatedField("PriceWithVAT"," price*1.23");`
 
 **NOTE: This method must be added before choosing the fields to be listed setFieldsActive**
