@@ -46,7 +46,10 @@ Must include:
 > * #delText element to show text (record description)
 > *.tbTitle - the table title (optional)
 
-## M
+## Modal form for importing records
+
+We can use a csv file to bulk import records
+
 #frmCSV - Form for importe csv file. Must include:
               <input type="hidden" name="do" value="csv">
               #importLst - for update de list of fields
