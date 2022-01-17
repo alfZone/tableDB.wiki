@@ -50,7 +50,8 @@ Must include:
 
 We can use a csv file to bulk import records
 
-#frmCSV - Form for importe csv file. Must include:
-              <input type="hidden" name="do" value="csv">
-              #importLst - for update de list of fields
-              .tbTitle -  the table title (optional)
+Must include:
+> * an id #frmCSV 
+> * `<input type="hidden" name="do" value="csv">` - to flag the action to perform
+> * #importLst - for update de list of fields
+> * .tbTitle -  the table title (optional)
