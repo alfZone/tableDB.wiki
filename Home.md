@@ -54,7 +54,7 @@ and in the top of simple_html_dom.php
 
 # Basic usage
 
-a php file must be created, as in the example exempleUserManager.php also included in the package
+A php file must be created, as in the example exempleUserManager.php taht is also included in the package
 
      $table= new TableBD();                                            //set the fields you want fill when creating a new record
      $table->setTemplate("templatePath/tables.html");                  //define the temple path
