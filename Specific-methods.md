@@ -7,9 +7,9 @@ Adds a new calculated field, where $nameField is the name of the new field we wa
 Can be used to add fields to the table that can be displayed. For example the VAT value of a product or a substring of a text
 
 
-`$table->setCalculatedField("urls1"," SUBSTRING(urls, 1, 3)");
+`$table->setCalculatedField("urls1"," SUBSTRING(urls, 1, 3)");`
 
-$table->setCalculatedField("PriceWithVAT"," price*1.23");`
+`$table->setCalculatedField("PriceWithVAT"," price*1.23");`
 
 **NOTE: This method must be added before choosing the fields to be listed setFieldsActive**
 
