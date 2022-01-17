@@ -7,8 +7,8 @@ Adds a new calculated field, where $nameField is the name of the new field we wa
 Can be used to add fields to the table that can be displayed. For example the VAT value of a product or a substring of a text
 
 
-$table->setCalculatedField("urls1"," SUBSTRING(urls, 1, 3)");
-$table->setCalculatedField("PriceWithVAT"," price*1.23");
+`$table->setCalculatedField("urls1"," SUBSTRING(urls, 1, 3)");`
+`$table->setCalculatedField("PriceWithVAT"," price*1.23");`
 
 **NOTE: This method must be added before choosing the fields to be listed setFieldsActive**
 
@@ -18,7 +18,7 @@ Defines a default value to be considered in a new introduction where $field is t
 
 exemple: 
 
-$table->setDefaultValue("created_by", "$userId");
+`$table->setDefaultValue("created_by", "$userId");`
 
 set the userId of a loged user to be the creator of a record
 
@@ -29,6 +29,6 @@ Set a javascript action to a field. $Field is the name of field to add a javascr
 
 exemple:
 
-$tabela->setJSAction('sectionid','onClick="FilterItems(this.value);"');
+`$tabela->setJSAction('sectionid','onClick="FilterItems(this.value);"');`
 
 In this example we are indicating that the HTML element it becomes click sensitive and in this event it will call the FilterItems function. Function FilterItems is not include and must be provide on table template file
