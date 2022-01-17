@@ -1,6 +1,6 @@
 # The TemplatePage
 
-You can use any template page you want, acording with the site design. But some elements are mandatory.
+By defaul we offer a TableBD.html template page, but you can use any template page you want, acording with the site design. But some elements are mandatory.
 
 ## Mandatory elements
 
@@ -46,7 +46,7 @@ Must include:
 > * #delText element to show text (record description)
 > *.tbTitle - the table title (optional)
 
-
+## M
 #frmCSV - Form for importe csv file. Must include:
               <input type="hidden" name="do" value="csv">
               #importLst - for update de list of fields
