@@ -17,17 +17,25 @@ The buttons to be repeat in each line
 * .bsee - Only one button open an external page to see a select record
 * #mytable - id for the table to be filtered using javascript or jquery
 
-3 modals forms:
-#frmIU - Form with one type of input for construct de new/update form modal. Must include:
-> * - <input type="hidden" id="do" name="do" value="ci"> - tu flag the action to perform
-> *               #frmIOTitulo -  for the title of modal
-> *               .tbTitle -  the table title (optional)
-> *               <input type="text"
-> *               <input type="password"
-> *               <select 
-> *               <input type="date"
-> *               <textarea id="textAreaN">
-> *               <input type="checkbox" 
+3 modals forms
+
+## Add or Update form
+
+this form with the HTML id #frmIU is a form with one type of each HTML input element, for building the record new/update modal form.
+
+Must include:
+> * `<input type="hidden" id="do" name="do" value="ci">` - to flag the action to perform
+> * #frmIOTitulo -  for the title of modal
+> * tbTitle -  the table title (optional)
+> * `<input type="text"` - for text fields
+> * `<input type="password"` - for password fields
+> * `<select` - for a list of values
+> * `<input type="date"` - for a date field
+> * `<textarea id="textAreaN">` - for a reach field text
+> * `<input type="checkbox"` - for a checkbox
+
+
+
 #frmD - Form for confirm record delete. Must include:
               <input type="hidden" name="do" value="cd">
               <input type="hidden" id="deleteKey" name="id" value="">
