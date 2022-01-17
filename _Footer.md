@@ -1,1 +1,1 @@
-Copyright © 2021 All rights reserved | This clase is made with :-) by alf
+Copyright © 2021 All rights reserved | This class is made with :-) by alf
