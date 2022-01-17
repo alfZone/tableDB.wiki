@@ -56,12 +56,14 @@ and in the top of simple_html_dom.php
 
 A php file must be created, as in the example exempleUserManager.php taht is also included in the package
 
-     $table= new TableBD();                                            //set the fields you want fill when creating a new record
-     $table->setTemplate("templatePath/tables.html");                  //define the temple path
+     
+                                                                       //set the fields you want fill when creating a new record     
+     $table= new TableBD();                                            //create an object
+     $table->setTemplate("templatePath/tables.html");                  //define the template path
      $table->setTitle("Users List");                                   //set a page title
-     $table->prepareTable("users");                                    //prepare a database table named users 
+     $table->prepareTable("users");                                    //prepare a database table. In the exemple the table name is users 
      $table->setFieldsAtive("id, nome, login, email, ativo", 'ver');   //set the fields you want to see in the list    
-     $table->setFieldPass("senha",0, "md5");                           //define field name senha (in portuguese password) as a password, hidding the file 
+     $table->setFieldPass("passw",0, "md5");                           //define field name passw as a password, hidding the file 
                                                                        //when typing and encriped when saveded in database
      $table->setFieldsAtive("nome, login, pass, email, tipo, ativo", 'novo');    //set the fields you want fill when creating a new record
      $table->setFieldsAtive("nome, login, pass, email, tipo, ativo", 'csv');     //set the fields you want fill when importing a set of records
@@ -79,13 +81,13 @@ A php file must be created, as in the example exempleUserManager.php taht is als
 
 To create the class we use `$table= new TableBD();`
 
-We can customize a [[Template Page|TemplatePage]]. To define this page template with the table we indicate the path in `$table->setTemplate("templatePath/tables.html");`
+We can customize a [[Template Page|TemplatePage]]. To define this page template to be used with the table we indicate the path in `$table->setTemplate("templatePath/tables.html");`
 
 The table title is changed using the `$table->setTitle("Users List");` method;
 
 The choice of the table to be generated is done in the property `$table->prepareTable("users");`
 
-We can decide which table fields we are going to see according to the operation we are performing. In the property $`table->setFieldsActive("id, name, login, email, asset", 'list');` we indicate in a string the table fields separated by commas in the first parameter and the action in the second. Possible actions are:
+We can decide which fields of the table we are going to see according to the operation we are performing. In the property $`table->setFieldsActive("id, name, login, email, asset", 'list');` we indicate in a string the table fields separated by commas in the first parameter and the action in the second. Possible actions are:
 * list or see - the list of columns in the table;
 * new - the list of fields to be shown when we are adding a new record;
 * edt - the list of fields to be shown when editing a record;
@@ -95,14 +97,13 @@ We can decide which table fields we are going to see according to the operation 
 we use `$table->setFieldPass("password",0, "md5");` to indicate if a field is of type password and which encryption key should be used
 
 
-When the table we are using has foreign keys or has encoded values, it is possible to transform these fields to receive values ​​from sql queries to other tables or receive a list of values
+When the table we are using has foreign keys or has encoded values, it is possible to transform these fields to receive values ​​from a SQL querie from other tables or receive a list of values
 In the case of a query to another database table, we use the property `$table->setFieldList("type",1,"SELECT `id`, `userType` FROM `userTypes` order by `userType` ");` which has as its first parameter the estragueiro key field. The second parameter is the list type: 
 * 1 - sql query; 
-* 2 - list of fields. 
+* 2 - list of fields.  
 
-The third parameter is a sql statement where we pass the ID and then the text field.
+The third parameter is a SQL statement where we pass the ID and then the text field.
 In the case of a list, we change the second and third parameters (`$table->setFieldList("active",2,"0=>inactive,1=>active");`)
-putting 2 in the second (2 - list of fields) and the third is a string with the list of options, separated by comma, with the for key=> value.
+putting 2 in the second (2 - list of fields) and the third is a string with the list of options, separated by comma, with the for key => value.
 
-
-In the property `$table->getLinkPage("viewRecordPage.php");` we can indicate which page should be opened to show a record. A new icon will appear for this.
+In the property `$table->getLinkPage("viewRecordPage.php");` we can indicate which page should be opened to show a record. A new icon will appear for this. An id (record key) will be pass on the url.
