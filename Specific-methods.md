@@ -6,9 +6,13 @@ Stores the name (url) of the page that should be opened to show the record. Wher
 
 exemple:
 
-`$tabela->setLinkPage("http://galeria.esmonserrate.org/public/tarefa",0);`
+`$table->setLinkPage("http://galeria.esmonserrate.org/public/tarefa",0);`
 
 ![](https://github.com/alfZone/tabledb/blob/main/images/seePage1.JPG)
+
+`$table->setLinkPage("http://galeria.esmonserrate.org/public/tarefa",1);`
+
+![](https://github.com/alfZone/tabledb/blob/main/images/seePage2.JPG)
 
 ### setCalculatedField($nameField,$sqlCalcFormula)
 
