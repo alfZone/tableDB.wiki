@@ -4,6 +4,12 @@
 
 Stores the name (url) of the page that should be opened to show the record. Where the page is the address (url) for a html `$page` to show a record and `$style` is the way that a key value are passed. if style=0 then the url to see is url?id=keyValue. if style=1 then the url is url/keyValue
 
+exemple:
+
+`$tabela->setLinkPage("http://galeria.esmonserrate.org/public/tarefa",0);`
+
+![](https://github.com/alfZone/tabledb/blob/main/images/seePage1.JPG)
+
 ### setCalculatedField($nameField,$sqlCalcFormula)
 
 Adds a new calculated field, where $nameField is the name of the new field we want to add and which will result from a SQL operation, and $sqlCalcFormula is a SQL operation that can involve other fields in the table
