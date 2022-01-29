@@ -10,6 +10,8 @@ exemple:
 
 ![](https://github.com/alfZone/tabledb/blob/main/images/seePage1.JPG)
 
+or
+
 `$table->setLinkPage("http://galeria.esmonserrate.org/public/tarefa",1);`
 
 ![](https://github.com/alfZone/tabledb/blob/main/images/seePage2.JPG)
