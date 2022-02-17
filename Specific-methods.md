@@ -16,7 +16,7 @@ or
 
 ![](https://github.com/alfZone/tabledb/blob/main/images/seePage2.JPG)
 
-### setCalculatedField($nameField,$sqlCalcFormula)
+### Add Calculated Fields: setCalculatedField($nameField,$sqlCalcFormula)
 
 Adds a new calculated field, where $nameField is the name of the new field we want to add and which will result from a SQL operation, and $sqlCalcFormula is a SQL operation that can involve other fields in the table
 
@@ -29,7 +29,7 @@ Can be used to add fields to the table that can be displayed. For example the VA
 
 **NOTE: This method must be added before choosing the fields to be listed setFieldsActive**
 
-### setDefaultValue($field, $value) 
+### Set default values: setDefaultValue($field, $value) 
 
 Defines a default value to be considered in a new introduction where $field is the name of the field in which we want to define an initial value and $value is the initial value to be considered
 
@@ -40,7 +40,7 @@ exemple:
 set the userId of a loged user to be the creator of a record
 
 
-### setJSAction($field, $action) 
+### Add JS events to a field: setJSAction($field, $action) 
 
 Set a javascript action to a field. $Field is the name of field to add a javascript action, and $action is the action you want to call
 
