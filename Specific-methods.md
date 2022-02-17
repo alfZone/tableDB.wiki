@@ -1,6 +1,6 @@
 ## Specific methods
  
-### setLinkPage($page,$style=0)
+### View More Pages: setLinkPage($page,$style=0)
 
 Stores the name (url) of the page that should be opened to show une record. Where the `$page` is the address (url) for a html page to show a record and `$style` is the way that the key value are passed. if style=0 then the url to see is url?id=keyValue. if style=1 then the url is url/keyValue
 
