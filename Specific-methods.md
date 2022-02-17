@@ -1,5 +1,14 @@
 ## Specific methods
  
+### Field that contain url to images: setImageField($field,$path,$percentage='100%')
+
+Change presentions of the field to an html image, to be seen in the list of records. Where field is the name of the field that we want to change to image type and path is the path to be added to the url of the image, and percentage is the % of the height of the image.
+
+exemple:
+
+`$table->setImageField("photo","../fotos/thumbs/",30);`
+
+
 ### View More Pages: setLinkPage($page,$style=0)
 
 Stores the name (url) of the page that should be opened to show une record. Where the `$page` is the address (url) for a html page to show a record and `$style` is the way that the key value are passed. if style=0 then the url to see is url?id=keyValue. if style=1 then the url is url/keyValue
