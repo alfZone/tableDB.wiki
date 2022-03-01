@@ -1,5 +1,15 @@
 ## Specific methods
  
+### Readonly, update and full control: setAutentication($mode)
+
+Defines if by default the user has permissions to see, create new, delete and change records
+Where $mode can be:
+* a - for all possibilitys: to see, create new, delete and change, 
+* u - update - only change data, 
+* r - read can only see,  
+* e - edit It only allows edition,  
+* n - new It only allows creating new records     
+
 ### Field that contain url to images: setImageField($field,$path,$percentage='100%')
 
 Change presentions of the field to an html image, to be seen in the list of records. Where field is the name of the field that we want to change to image type and path is the path to be added to the url of the image, and percentage is the % of the height of the image.
