@@ -4,11 +4,12 @@
 
 Defines if by default the user has permissions to see, create new, delete and change records
 Where $mode can be:
-* a - for all possibilitys: to see, create new, delete and change, 
+* a - for all possibilitys: to see, create new, delete and change - **is the default value**, 
 * u - update - only change data, 
 * r - read can only see,  
 * e - edit It only allows edition,  
-* n - new It only allows creating new records     
+* n - new It only allows creating new records   
+* v - external page to see  - View More Pages: setLinkPage($page,$style=0) for more details
 
 ### Field that contain url to images: setImageField($field,$path,$percentage='100%')
 
