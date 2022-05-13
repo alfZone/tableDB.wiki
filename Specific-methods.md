@@ -1,6 +1,6 @@
-## Specific methods
+# Specific methods
  
-### Readonly, update and full control: setAutentication($mode)
+## Readonly, update and full control: setAutentication($mode)
 
 Defines if by default the user has permissions to see, create new, delete and change records
 Where $mode can be:
@@ -11,15 +11,17 @@ Where $mode can be:
 * n - new It only allows creating new records   
 * v - external page to see  - View More Pages: setLinkPage($page,$style=0) for more details
 
-### Field that contain url to images: setImageField($field,$path,$percentage='100%')
 
-Change presentions of the field to an html image, to be seen in the list of records. Where field is the name of the field that we want to change to image type and path is the path to be added to the url of the image, and percentage is the % of the height of the image.
+## Images
+### Field that contain url to images: setImageField($field,$path,$percentage='100%',"$defaultImage="")
+
+Change presentions of the field to an html image, to be seen in the list of records. Where field is the name of the field that we want to change to image type and path is the path to be added to the url of the image, and percentage is the % of the height of the image. defaultImage is an image to replace null and "" values
 
 exemple:
 
-`$table->setImageField("photo","../fotos/thumbs/",30);`
+`$table->setImageField("photo","../fotos/thumbs/",30,"noFoto.png");`
 
-
+## Link to other pages
 ### View More Pages: setLinkPage($page,$style=0)
 
 Stores the name (url) of the page that should be opened to show une record. Where the `$page` is the address (url) for a html page to show a record and `$style` is the way that the key value are passed. if style=0 then the url to see is url?id=keyValue. if style=1 then the url is url/keyValue
