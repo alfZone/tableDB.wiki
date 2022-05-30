@@ -97,13 +97,18 @@ We can decide which fields of the table we are going to see according to the ope
 we use `$table->setFieldPass("password",0, "md5");` to indicate if a field is of type password and which encryption key should be used
 
 
-When the table we are using has foreign keys or has encoded values, it is possible to transform these fields to receive values ​​from a SQL querie from other tables or receive a list of values
-In the case of a query to another database table, we use the property `$table->setFieldList("type",1,"SELECT `id`, `userType` FROM `userTypes` order by `userType` ");` which has as its first parameter the estragueiro key field. The second parameter is the list type: 
+When the table we are using has foreign keys or has encoded values, it is possible to transform these fields to receive values ​​from a SQL querie from other tables or receive a list of values or both.
+In the case of a query to another database table, we use the property `$table->setFieldList("type",1,"SELECT `id`, `userType` FROM `userTypes` order by `userType` ");` The first parameter is the name of the field. The second is the type of list, that can be:
 * 1 - sql query; 
-* 2 - list of fields.  
+* 2 - list of fields;
+* 3 - both sql + values.  
 
 The third parameter is a SQL statement where we pass the ID and then the text field.
 In the case of a list, we change the second and third parameters (`$table->setFieldList("active",2,"0=>inactive,1=>active");`)
 putting 2 in the second (2 - list of fields) and the third is a string with the list of options, separated by comma, with the for key => value.
+
+Both can combine SQL select with more values defined manually. For exemple `$table->setField List("codUser",3,"SELECT `id`, `name` FROM `users` order by `name`|0=>Not defined");`
+
+### Link for other page
 
 In the property `$table->getLinkPage("viewRecordPage.php");` we can indicate which page should be opened to show a record. A new icon will appear for this. An id (record key) will be pass on the url.
