@@ -115,7 +115,7 @@ In the property `$table->getLinkPage("viewRecordPage.php");` we can indicate whi
 
 ### Field label
 
-We can use the database field comment to label a field ou the function setLabel(field,label);
+We can use the database field comment to label a field ou the function `setLabel(field,label)`;
 
 
 
