@@ -112,3 +112,10 @@ Both can combine SQL select with more values defined manually. For exemple `$tab
 ### Link for other page
 
 In the property `$table->getLinkPage("viewRecordPage.php");` we can indicate which page should be opened to show a record. A new icon will appear for this. An id (record key) will be pass on the url.
+
+### Field label
+
+We can use the database field comment to label a field ou the function setLabel(field,label);
+
+
+
