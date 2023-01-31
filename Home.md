@@ -20,14 +20,13 @@ To utilize it, two additional classes and an HTML template (TableBD.html) are re
 
 # Install
 
-Download files to a server folder.
-The Database and simple_html_dom classes must be included in the TableBD class
+Download the files to a server directory. The "Database" and "simple_html_dom" classes must be incorporated into the "TableBD" class directory.
 
-you need to decompress simple_html_dom.zip.
+It is necessary to unzip the "simple_html_dom.zip" file.
 
 ## If you don't use a class loaders
 
-If you don't uses a class autoload you need to change the lines in the class TableBD.php
+If you don't uses a class autoload you need to change the lines in the "TableBD.php" class.
 
 `use classes\db\Database;`
 `use classes\simplehtmldom\simple_html_dom;`
@@ -37,7 +36,7 @@ to
 `include_once("Database.php");
 include_once("simplehtmldom\simple_html_dom");`
 
-also you need to hide all `use ` and `namespace ` evocation in TableBD.php
+Additionally, you need to conceal all references to use and namespace in the "TableBD.php" class.
 
 `//namespace classes\db;`
 `//use classes\db\Database;`
@@ -53,7 +52,7 @@ and in the top of simple_html_dom.php
 
 # Basic usage
 
-A php file must be created, as in the example exempleUserManager.php taht is also included in the package
+A PHP file must be created, similar to the example file "exempleUserManager.php" that is included in the package.
 
      
                                                                        //set the fields you want fill when creating a new record     
@@ -86,35 +85,33 @@ The table title is changed using the `$table->setTitle("Users List");` method;
 
 The choice of the table to be generated is done in the property `$table->prepareTable("users");`
 
-We can decide which fields of the table we are going to see according to the operation we are performing. In the property $`table->setFieldsActive("id, name, login, email, asset", 'list');` we indicate in a string the table fields separated by commas in the first parameter and the action in the second. Possible actions are:
-* list or see - the list of columns in the table;
+We can choose which table fields to display based on the operation being performed. In the property $table->setFieldsActive("id, name, login, email, asset", 'list');, we specify the fields separated by commas in the first parameter and the action in the second. Possible actions are:* list or see - the list of columns in the table;
 * new - the list of fields to be shown when we are adding a new record;
 * edt - the list of fields to be shown when editing a record;
 * csv - the list of fields to be added in an import
 
 
-we use `$table->setFieldPass("password",0, "md5");` to indicate if a field is of type password and which encryption key should be used
+We use $table->setFieldPass("password", 0, "md5"); to specify that a field is a password type and what encryption key to use.
 
 
-When the table we are using has foreign keys or has encoded values, it is possible to transform these fields to receive values ​​from a SQL querie from other tables or receive a list of values or both.
-In the case of a query to another database table, we use the property `$table->setFieldList("type",1,"SELECT `id`, `userType` FROM `userTypes` order by `userType` ");` The first parameter is the name of the field. The second is the type of list, that can be:
+When the table in use has foreign keys or encoded values, it's possible to modify these fields to receive values from a SQL query to other tables or a list of values, or both.
+For a query to another database table, we use the property $table->setFieldList("type", 1, "SELECT id, userTypeFROMuserTypesorder byuserType ");. The first parameter is the field name. The second is the type of list, which can be:
 * 1 - sql query; 
 * 2 - list of fields;
 * 3 - both sql + values.  
 
-The third parameter is a SQL statement where we pass the ID and then the text field.
-In the case of a list, we change the second and third parameters (`$table->setFieldList("active",2,"0=>inactive,1=>active");`)
-putting 2 in the second (2 - list of fields) and the third is a string with the list of options, separated by comma, with the for key => value.
-
+The third parameter is a SQL statement that retrieves the ID and the text field.
+For a list, we modify the second and third parameters ($table->setFieldList("active", 2, "0=>inactive,1=>active");)
+by setting 2 in the second (2 - list of fields) and a string with the list of options separated by commas with the format key => value in the third.
 Both can combine SQL select with more values defined manually. For exemple `$table->setField List("codUser",3,"SELECT `id`, `name` FROM `users` order by `name`|0=>Not defined");`
 
 ### Link for other page
 
-In the property `$table->getLinkPage("viewRecordPage.php");` we can indicate which page should be opened to show a record. A new icon will appear for this. An id (record key) will be pass on the url.
+In the property $table->getLinkPage("viewRecordPage.php");, we can specify the page to open for displaying a record. A new icon will appear for this. The record key (ID) will be passed in the URL.
 
 ### Field label
 
-We can use the database field comment to label a field ou the function `setLabel(field,label)`;
+We can either use the database field comment as a label for a field, or use the function setLabel(field, label) to set a custom label.
 
 
 
