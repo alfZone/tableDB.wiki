@@ -77,3 +77,15 @@ In this example we are indicating that the HTML element it becomes click sensiti
 Introduce an enhanced debugging mechanism with the method `setDebugShow($value)`.
 
 `setDebugShow($value)` Enable debug mode to view the SQL queries and better comprehend errors. The value is a flag that can take a value of 1 to display SQL strings or 0 to hide them.
+
+## Multiple Deletions
+
+The ability to delete multiple records is NOT ACTIVATED automatically. Two changes need to be made in the typical configuration.
+
+1. Add a button to the HTML template page, with the `id="bdelm"`.
+
+`<button type="button" class="btn btn-info" id="bdelm" data-do="dm"><i class="bi bi-file-earmark-excel-fill"></i></button>`
+
+2. Add the option `$table->setMultiple(true);` to the configuration file so that a checkbox is displayed to the right of the action buttons for each row.
+
+
