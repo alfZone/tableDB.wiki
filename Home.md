@@ -4,7 +4,7 @@ The goal of this class is to simplify database table management. With a few conf
 
 The purpose of this class is to offer easy database table management.
 
-To utilize it, two additional classes and an HTML template (TableBD.html) are required. The classes and template are included in the package and an example HTML file (exempleUserManager.php) of usage is provided for reference.
+To use it, two additional classes and an HTML template (TableBD.html) are required. The classes and template are included in the package and an example HTML file (exempleUserManager.php) of usage is provided.
 
 # Images
 
@@ -36,7 +36,7 @@ to
 `include_once("Database.php");
 include_once("simplehtmldom\simple_html_dom");`
 
-Additionally, you need to conceal all references to use and namespace in the "TableBD.php" class.
+Additionally, you need to comment out all references to use and namespace in the "TableBD.php" class.
 
 `//namespace classes\db;`
 `//use classes\db\Database;`
@@ -44,7 +44,7 @@ Additionally, you need to conceal all references to use and namespace in the "Ta
 `//use DOMDocument;`
 `//use DomXPath;`
 
-and in the top of simple_html_dom.php
+And at the top of simple_html_dom.php
 
 `//namespace classes\simplehtmldom;`
 
@@ -79,7 +79,7 @@ A PHP file must be created, similar to the example file "exempleUserManager.php"
 
 To create the class we use `$table= new TableBD();`
 
-We can customize a [[Template Page|TemplatePage]]. To define this page template to be used with the table we indicate the path in `$table->setTemplate("templatePath/tables.html");`
+We can customize a [[Template Page|TemplatePage]]. To define this page template to be used with the table, we indicate the path in `$table->setTemplate("templatePath/tables.html");`
 
 The table title is changed using the `$table->setTitle("Users List");` method;
 
@@ -91,7 +91,7 @@ We can choose which table fields to display based on the operation being perform
 * csv - the list of fields to be added in an import
 
 
-We use $table->setFieldPass("password", 0, "md5"); to specify that a field is a password type and what encryption key to use.
+We use $table->setFieldPass("password", 0, "md5"); to specify that a field is of type password and what encryption method to use.
 
 
 When the table in use has foreign keys or encoded values, it's possible to modify these fields to receive values from a SQL query to other tables or a list of values, or both.
