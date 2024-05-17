@@ -20,11 +20,11 @@ To use it, two additional classes and an HTML template (TableBD.html) are requir
 
 # Concept
 
-The next image shows the conceptual model for TableDB. The web client accesses the configuration file (exampleUserManager.php), which is where we configure the attributes to be shown in every CRUD operation. We will expand on this in more detail in the **Basic Usage** chapter.
+The next image illustrates the conceptual model for TableDB. The web client accesses the configuration file (exampleUserManager.php), where we set up the attributes displayed in every CRUD operation. More details will be provided in the basic usage chapter.
 
-The configuration file (exampleUserManager.php) calls the TableDB class, which uses TableDB.html as a template to prepare an HTML table for CRUD database operations. The HTML table also includes modal forms for performing CRUD tasks.
+The configuration file (exampleUserManager.php) invokes the TableDB class, which uses TableDB.html as a template to generate an HTML table for CRUD operations. This HTML table also includes modal forms for performing CRUD tasks.
 
-The Database.php class connects to the MySQL database. The configuration for the connection is set in another file named config.php.
+The Database.php class establishes a connection to the MySQL database, with the connection settings specified in the config.php file.
 
 
 ![tableDB](https://github.com/alfZone/tableDB/assets/47450247/29d9d0a0-7132-49c6-b507-1c4ddc8ee275)
