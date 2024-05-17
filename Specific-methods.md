@@ -1,15 +1,28 @@
 # Specific methods
  
-## Readonly, update and full control: setAutentication($mode)
+## Readonly, Update, and Full Control
+### `setAutentication($mode)`
 
-Defines if by default the user has permissions to see, create new, delete and change records
-Where $mode can be:
-* a - for all possibilitys: to see, create new, delete and change - **is the default value**, 
-* u - update - only change data, 
-* r - read can only see,  
-* e - edit It only allows edition,  
-* n - new It only allows creating new records   
-* v - external page to see  - View More Pages: setLinkPage($page,$style=0) for more details
+This method is used to define the default permissions for a user regarding their ability to view, create, delete, and modify records. The `$mode` parameter specifies the level of access granted to the user. The available modes and their respective permissions are as follows:
+* a - All possibilities (default value) - The user can view, create new records, delete records, and make changes.
+* u - Update - The user can only change data. 
+* r - Read - The user can only view records. 
+* e - Edit - The user can only edit records. 
+* n -  New - The user can only create new records.
+* v - External page to view - The user can view more pages. Use the `setLinkPage($page, $style=0)` method for more details.
+
+####Usage Example
+To use the `setAuthentication` method, you need to call it with the appropriate `$mode` parameter based on the level of access you want to grant. Here are some examples:
+
+Grant Full Access (Default) `setAuthentication('a');`
+Grant Update Only Access `setAuthentication('u');`
+Grant Read Only Access `setAuthentication('r');`
+Grant Edit Only Access `setAuthentication('e');`
+Grant New Record Creation Only Access `setAuthentication('n');`
+Grant External Page View Access `setAuthentication('v');`
+
+_**Note**_
+When using the external page view mode `(v)`, make sure to configure the external pages using the `setLinkPage($page, $style=0)` method to define
 
 
 ## Images
