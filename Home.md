@@ -32,9 +32,8 @@ The Database.php class connects to the MySQL database. The configuration for the
 
 # Install
 
-Download the files to a server directory. The "Database" and "simple_html_dom" classes must be incorporated into the "TableBD" class directory.
+Download the files to a server directory. The "Database" "strings" and "simple_html_dom" classes must be incorporated into the "TableBD" class directory.
 
-It is necessary to unzip the "simple_html_dom.zip" file.
 
 ## If you don't use a class loaders
 
