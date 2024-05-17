@@ -26,20 +26,22 @@ When using the external page view mode `(v)`, make sure to configure the externa
 
 
 ## Images
-### Field that contain url to images: setImageField($field,$path,$percentage='100%',"$defaultImage="")
+### Field that contain url to images 
+#### s`etImageField($field,$path,$percentage='100%',"$defaultImage="")`
 
-Change presentions of the field to an html image, to be seen in the list of records. Where field is the name of the field that we want to change to image type and path is the path to be added to the url of the image, and percentage is the % of the height of the image. defaultImage is an image to replace null and "" values
+Transforms the specified field into an HTML image element, which will be displayed in the list of records. The `$field` parameter is the name of the field to be converted into an image type. The `$path` parameter is the path to be prefixed to the image URL. The `$percentage` parameter specifies the height of the image as a percentage, and `$defaultImage` is an image to display for null or empty values.
 
-exemple:
+Example:
 
 `$table->setImageField("photo","../fotos/thumbs/",30,"noFoto.png");`
 
-## Link to other pages
-### View More Pages: setLinkPage($page,$style=0)
+## Link to Other Pages
+### View More Pages: 
+#### `setLinkPage($page,$style=0)`
 
-Stores the name (url) of the page that should be opened to show une record. Where the `$page` is the address (url) for a html page to show a record and `$style` is the way that the key value are passed. if style=0 then the url to see is url?id=keyValue. if style=1 then the url is url/keyValue
+Specifies the URL of the page to be opened to show a record. The `$page` parameter is the URL of the HTML page that will display the record. The `$style` parameter determines how the key value is passed in the URL. If `$style=0`, the URL will be in the format `url?id=keyValue`. If `$style=1`, the URL will be in the format `url/keyValue`.
 
-exemple:
+Example:
 
 `$table->setLinkPage("http://galeria.esmonserrate.org/public/tarefa",0);`
 
