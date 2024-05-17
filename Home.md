@@ -18,6 +18,10 @@ To use it, two additional classes and an HTML template (TableBD.html) are requir
 
 [[https://github.com/alfZone/tabledb/blob/main/images/edit.JPG|alt=edit]]
 
+# Concept
+
+asaasa
+
 # Install
 
 Download the files to a server directory. The "Database" and "simple_html_dom" classes must be incorporated into the "TableBD" class directory.
