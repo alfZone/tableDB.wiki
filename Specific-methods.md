@@ -14,12 +14,12 @@ This method is used to define the default permissions for a user regarding their
 ####Usage Example
 To use the `setAuthentication` method, you need to call it with the appropriate `$mode` parameter based on the level of access you want to grant. Here are some examples:
 
-Grant Full Access (Default) `setAuthentication('a');`
-Grant Update Only Access `setAuthentication('u');`
-Grant Read Only Access `setAuthentication('r');`
-Grant Edit Only Access `setAuthentication('e');`
-Grant New Record Creation Only Access `setAuthentication('n');`
-Grant External Page View Access `setAuthentication('v');`
+* Grant Full Access (Default) `setAuthentication('a');`
+* Grant Update Only Access `setAuthentication('u');`
+* Grant Read Only Access `setAuthentication('r');`
+* Grant Edit Only Access `setAuthentication('e');`
+* Grant New Record Creation Only Access `setAuthentication('n');`
+* Grant External Page View Access `setAuthentication('v');`
 
 _**Note**_
 When using the external page view mode `(v)`, make sure to configure the external pages using the `setLinkPage($page, $style=0)` method to define
