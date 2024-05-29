@@ -66,7 +66,7 @@ Can be used to add fields to the table that can be displayed. For example the VA
 
 **NOTE: This method must be added before choosing the fields to be listed setFieldsActive**
 
-## Set default values
+## Set Default Values
 ### setDefaultValue($field, $value) 
 
 Defines a default value to be considered in a new introduction where $field is the name of the field in which we want to define an initial value and $value is the initial value to be considered
