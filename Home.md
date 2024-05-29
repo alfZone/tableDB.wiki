@@ -81,10 +81,6 @@ A PHP file must be created, similar to the example file "exempleUserManager.php"
      $table->setFieldList("ativo",2,"0=>inativo,1=>ativo");
      $table->setLinkPage("viewRecordPage.php");
      //$table->setLabel('title',"Título");
-     //$table->preparaSQLparaAccao('novo');
-     //$table->fazlista();
-     //$table->includes(); 
-     //$table->formulario();
      $table->showHTML();
 
 
