@@ -53,7 +53,8 @@ or
 
 ![](https://github.com/alfZone/tabledb/blob/main/images/seePage2.JPG)
 
-### Add Calculated Fields: setCalculatedField($nameField,$sqlCalcFormula)
+## Add Calculated Fields
+### setCalculatedField($nameField,$sqlCalcFormula)
 
 Adds a new calculated field, where $nameField is the name of the new field we want to add and which will result from a SQL operation, and $sqlCalcFormula is a SQL operation that can involve other fields in the table
 
@@ -104,4 +105,7 @@ The ability to delete multiple records is NOT ACTIVATED automatically. Two chang
 
 2. Add the option `$table->setMultiple(true);` to the configuration file so that a checkbox is displayed to the right of the action buttons for each row.
 
+## Filter data
+## setCriterion($ criterion)
 
+You can define a WHERE condition in the SQL query by adding a criterion written as you would in the SQL WHERE clause, like attribute=value (e.g., userName='alf').
