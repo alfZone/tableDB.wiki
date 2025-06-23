@@ -4,10 +4,10 @@
 
 To enable list-type behavior for a field (e.g., a combo box during editing), use the following method:
 
-´´´
+```
 setFieldList($field,$mode,$listOrSql, $hideCode=0)
 
-´´´
+```
 This method transforms the specified $field into a list-type input for better user interaction.
 
 ### Parameters:
