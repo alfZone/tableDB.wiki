@@ -8,16 +8,12 @@ To enable list-type behavior for a field (e.g., a combo box during editing), use
 setFieldList($field,$mode,$listOrSql, $hideCode=0)
 
 ```
-This method transforms the specified $field into a list-type input for better user interaction.
+This method transforms the specified ```$field``` into a list-type input for better user interaction.
 
 ### Parameters:
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
-Parameter | Description
--- | --
-$field | The name of the database field to turn into a dropdown list.
-$mode | Defines how the list values are loaded:
+
+```$field``` - The name of the database field to turn into a dropdown list.
+```$mode``` - Defines how the list values are loaded:
   | 1 — SQL (external table)
   | 2 — Static list of values
   | 3 — SQL + additional list of values
