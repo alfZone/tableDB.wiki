@@ -20,8 +20,8 @@ This method transforms the specified ```$field``` into a list-type input for bet
 > > > 3.  — SQL + additional list of values
 
 ```$listOrSql``` A SQL string or a list of values, depending on the mode:
-> > > 2. Static list example: ```"1 => First, 2 => Second, 3 => Useful, a => Like this"```
 > > > 1. SQL example: ```"SELECT code, description FROM table ORDER BY description"```
+> > > 2. Static list example: ```"1 => First, 2 => Second, 3 => Useful, a => Like this"```
 > > > 3. SQL + list example: ```"SELECT code, description FROM table ORDER BY description|1 => First, 2 => Second"```
 
 ```$hideCode``` (Optional) If set to 1, hides the key (code) in the dropdown, showing only the value.
