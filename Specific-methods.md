@@ -1,4 +1,35 @@
 # Specific methods
+
+## List box for externel tables or values
+
+To enable list-type behavior for a field (e.g., a combo box during editing), use the following method:
+
+´´´
+setFieldList($field,$mode,$listOrSql, $hideCode=0)
+
+´´´
+This method transforms the specified $field into a list-type input for better user interaction.
+
+### Parameters:
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
+Parameter | Description
+-- | --
+$field | The name of the database field to turn into a dropdown list.
+$mode | Defines how the list values are loaded:
+  | 1 — SQL (external table)
+  | 2 — Static list of values
+  | 3 — SQL + additional list of values
+$listOrSql | A SQL string or a list of values, depending on the mode:
+  | - Static list example: "1 => First, 2 => Second, 3 => Useful, a => Like this"
+  | - SQL + list example: "SELECT code, description FROM table ORDER BY description \| 1 => First"
+$hideCode | (Optional) If set to 1, hides the key (code) in the dropdown, showing only the value.
+
+</body></html><!--EndFragment-->
+</body>
+</html>
+
  
 ## Readonly, Update, and Full Control
 ### `setAutentication($mode)`
@@ -79,7 +110,7 @@ exemple:
 set the userId of a loged user to be the creator of a record
 
 
-### Add JS events to a field: setJSAction($field, $action) 
+## Add JS events to a field: setJSAction($field, $action) 
 
 Set a javascript action to a field. $Field is the name of field to add a javascript action, and $action is the action you want to call
 
