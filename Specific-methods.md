@@ -105,6 +105,8 @@ exemple:
 
 set the userId of a loged user to be the creator of a record
 
+If `$table->setDefaultValue` is use on a date the default values should have te format "yyyy-mm-dd" ("2025-06-14")
+
 
 ## Add JS events to a field: setJSAction($field, $action) 
 
