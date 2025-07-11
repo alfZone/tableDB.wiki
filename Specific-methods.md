@@ -110,7 +110,7 @@ If `$table->setDefaultValue` is use on a date the default values should have the
 
 ## Add JS events to a field: setJSAction($field, $action) 
 
-Set a javascript action to a field. $Field is the name of field to add a javascript action, and $action is the action you want to call
+Set a javascript action to a field. $Field is the name of field to add a javascript action, and $action is the action you want to call. It only work on the form to add/edit.
 
 exemple:
 
