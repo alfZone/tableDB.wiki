@@ -118,6 +118,29 @@ exemple:
 
 In this example we are indicating that the HTML element it becomes click sensitive and in this event it will call the FilterItems function. Function FilterItems is not include and must be provide on table template file
 
+## Add HTML event: `setLinkJS($field, $jsCode)`
+
+In the table used to list values you can add an html/JavaScript event, such as `onClick=action(parameters)`.
+The `setLinkJS` method allows you to assign custom JavaScript code that will be triggered when a specific field is clicked.
+
+`$field`: the name of the database field that will respond to the JavaScript event.
+`$jsCode`: the  html/JavaScript event to be inserted into the field's HTML.
+
+exemple
+ 
+```php
+$table->setLinkJS("title","onclick=seeAction(5)");
+```
+
+or
+
+```php
+$table->setLinkJS("title","onclick=seeAction(kKey)");
+```
+
+In this example, the table that list the records will listen for click events on the 'title' field and execute the seeAction funcion. 
+You can pass constants, variables, or the reserved keyword kKey, which automatically passes the key value of the current record.
+
 ## Debug Mode
 
 Introduce an enhanced debugging mechanism with the method `setDebugShow($value)`.
