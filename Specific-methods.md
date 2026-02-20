@@ -66,3 +66,8 @@ The ability to delete multiple records is NOT ACTIVATED automatically. Two chang
 ## setCriterion($ criterion)
 
 You can define a WHERE condition in the SQL query by adding a criterion written as you would in the SQL WHERE clause, like attribute=value (e.g., userName='alf').
+
+## Enable/Disable summernote
+## setSummernote($value) 
+
+If $value is true, enables the summernote editor for text fields in the table. If $value is false, disables the summernote editor for text fields in the table.
