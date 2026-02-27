@@ -2,18 +2,43 @@
 
 The class respect the sql type of the field (text, number etc). But we can suplly more information to personalise the field.
 
-## File Upload
+# File Upload Field
 
-Change the field to type upload to be able to upload files. It will include a path field to determine the path where the file will be saved. The file will be saved with the name of the field and the date and time of the upload.
+Convert a standard form field into a file upload field. This functionality enables file uploads and automatically manages file storage with timestamp-based naming.
 
-``` setFieldUpload($field,$path) ```
+## Function
 
-@param field   is the field we want to change to type file upload
-@param path    is the path to be added to a file name to get to the file
+`setFieldUpload($field, $path)`
+
+### Parameters
+
+| Parameter | Type | Description |
+|-----------|------|-------------|
+| `$field` | string | The form field name to be converted to a file upload type |
+| `$path` | string | The absolute server path where uploaded files will be stored (e.g., `/home/USER/public_html/PATH_TO_UPLOADER_FOLDER/`) |
+
+### Behavior
+
+When a field is configured as an upload field:
+- The field type is modified to accept file uploads
+- Uploaded files are automatically saved to the specified path
+- Files are renamed using the format: `{field_name}_{timestamp}`
+- The original file extension is preserved
+
+### Prerequisites
+
+Ensure your API supports the PUT method for file uploads.
+
+### Example Usage
+
+```php
+// Convert the 'document' field to an upload field
+// Files will be saved to /home/user/public_html/uploads/
+setFieldUpload('field', '/home/user/public_html/uploads/');
 
 ## Images
 ### Field that contain url to images 
-#### s`etImageField($field,$path,$percentage='100%',"$defaultImage="")`
+#### `setImageField($field,$path,$percentage='100%',"$defaultImage="")`
 
 Transforms the specified field into an HTML image element, which will be displayed in the list of records. The `$field` parameter is the name of the field to be converted into an image type. The `$path` parameter is the path to be prefixed to the image URL. The `$percentage` parameter specifies the height of the image as a percentage, and `$defaultImage` is an image to display for null or empty values.
 
