@@ -34,7 +34,8 @@ Ensure your API supports the PUT method for file uploads.
 ```php
 // Convert the 'document' field to an upload field
 // Files will be saved to /home/user/public_html/uploads/
-setFieldUpload('field', '/home/user/public_html/uploads/');
+setFieldUpload('document', '/home/user/public_html/uploads/');
+```
 
 ## Images
 ### Field that contain url to images 
