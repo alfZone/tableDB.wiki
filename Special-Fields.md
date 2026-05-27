@@ -8,7 +8,7 @@ Convert a standard form field into a file upload field. This functionality enabl
 
 ## Function
 
-`setFieldUpload($field, $path)`
+`setFieldUpload($field,$path,$size,$method)`
 
 ### Parameters
 
@@ -16,6 +16,8 @@ Convert a standard form field into a file upload field. This functionality enabl
 |-----------|------|-------------|
 | `$field` | string | The form field name to be converted to a file upload type |
 | `$path` | string | The absolute server path where uploaded files will be stored (e.g., `/home/USER/public_html/PATH_TO_UPLOADER_FOLDER/`) |
+| `$size` | Defines the size of the image as it appears in the list. By default, the value is in pixels (px), but you can also use percentages by adding the % symbol. |
+| `$method` | is the method to upload image (POST - default or PUT) |
 
 ### Behavior
 
